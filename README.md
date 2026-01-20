@@ -1,5 +1,8 @@
 # 💻 Projeto Excel 1 | Planilha de Controle de Investimentos 
 
+## 😗 Visão Geral da Planilha
+![Imagem da Planilha Inteira](visao_total_do_projeto.png)
+
 ## 📃 Descrição do Projeto
 
 A planilha de controle de investimentos foi desenvolvida com o propósito único de fazer cálculos específicos sobre cada ativo de renda fixa, a fim de auxiliar investidores na organização de suas finanças e no planejamento de seus investimentos.
@@ -58,6 +61,10 @@ A terceira seção é flexível e muda de acordo com o perfil de investidor sele
 O gráfico abaixo da terceira seção representa os ativos em relação a suas porcentagens, o que facilita a visualização dos dados da seção anterior.
 
 ![Terceira seção do lado rosa](terceira_secao_do_lado_rosa_e_grafico.png)
+
+## 📃 Tabela de Apoio 
+
+![Imagem da Tabela de Apoio](tbl_de_apoio_visao_geral.png)
 
 ## 📃 Ferramentas Utilizadas
 
